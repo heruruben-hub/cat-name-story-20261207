@@ -6,7 +6,7 @@ Entry for the make.fun bounty "Your Cat's Name and Why It's Called That: One Lin
 
 ## The entry
 
-> Kentang — he crawled into a sack of potatoes as a kitten, fell asleep, and we only found him because one potato started purring.
+> Kentang — he vanished as a kitten and we searched the whole house, until we heard purring from the potato sack and found him asleep on top of his namesakes.
 
 ## Run
 
