@@ -1,0 +1,28 @@
+# Cat Name Story
+
+[![make.fun](https://make.fun/badge/u-jackxyz72-your-cat-s-name-and-why-it-s-called-that-8294ccb0.svg)](https://make.fun/c/u-jackxyz72-your-cat-s-name-and-why-it-s-called-that-8294ccb0)
+
+Entry for the make.fun bounty "Your Cat's Name and Why It's Called That: One Line": a single line of plain text, at most 280 characters — a cat's name plus the real-feeling, ridiculous reason behind it.
+
+## The entry
+
+> Kentang — he crawled into a sack of potatoes as a kitten, fell asleep, and we only found him because one potato started purring.
+
+## Run
+
+```sh
+python3 main.py
+```
+
+This writes the entry, followed by a trailing newline, to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`). To write somewhere else:
+
+```sh
+MAKEFUN_OUTPUT_DIR=/tmp/out-cat python3 main.py
+cat /tmp/out-cat/entry.txt
+```
+
+Python 3 standard library only; no dependencies.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
